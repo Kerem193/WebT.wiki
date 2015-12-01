@@ -1,4 +1,4 @@
-Was noch gemacht werden muss:
+Was aktuell gemacht wird:
 
 - Suche und Anzeige der Stellen + Filtern (M)
 - Detailansicht jeder Stelle (M)
@@ -7,7 +7,7 @@ Was noch gemacht werden muss:
 - Passwortsicherheit (reguläre Ausdrücke) (K)
 - AGB und Impressum im Footer (K)
 
-Danach:
+Was danach gemacht werden muss:
 
 - nach Bestätigen einer Aktion und neu laden der Seite eine Erfolg/Fehler-Meldung
 - Suche auf der Hauptseite durch die ganze Datenbank (Nachladen mit Ajax wie Google)
