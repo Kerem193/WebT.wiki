@@ -2,10 +2,10 @@ Was aktuell gemacht wird:
 
 - Suche und Anzeige der Stellen + Filtern (M)
 - Detailansicht jeder Stelle (M)
-- Kontaktseite (für registrierte Nutzer) (V)
-- Kontaktseite (für nicht registrierte Nutzer) (V)
+- Kontaktseite (für registrierte Nutzer) (V) -> ok (in einem)
+- Kontaktseite (für nicht registrierte Nutzer) (V) -> ok 
 - Passwortsicherheit (reguläre Ausdrücke) (K)
-- AGB und Impressum im Footer (K)
+- AGB und Impressum im Footer (K) -> ok
 
 Was danach gemacht werden muss:
 
